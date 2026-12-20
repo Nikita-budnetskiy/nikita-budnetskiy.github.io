@@ -101,3 +101,16 @@ h1{animation:appear .72s ease-out}
 .coverage blockquote{margin:21px 0 9px;font:italic 500 clamp(25px,2.4vw,48px)/1.21 'Cormorant Garamond',Georgia,serif}
 .coverage figure+h3{margin-top:42px}
 @media(max-width:500px){.coverage figure{padding:21px 0 28px}.coverage time{font-size:12px}.coverage figcaption{gap:7px}.coverage figure+h3{margin-top:26px}}
+
+#events time{color:var(--paper);font-size:clamp(14px,1.12vw,24px)}
+#events strong small{display:block;color:var(--accent);font-size:.82em;margin-top:6px}
+#events strong b{color:var(--accent);font-size:.85em}
+#events em{display:block;color:#aaa;font-size:.92em;font-style:normal;margin-top:3px}
+#events span{overflow-wrap:anywhere}
+#events summary{font-weight:400;color:var(--accent);border-color:#444}
+#events summary:hover{color:white}
+#events #archive summary{color:#ddd}
+#events #archive summary:hover{color:var(--accent)}
+#events [hidden]{display:none}
+@media(min-width:761px){#events h2{position:sticky;top:2rem;align-self:start}}
+@media(max-width:760px){#events li{gap:7px}#events li span{text-align:left}#events em{display:inline}#events em:before{content:" · "}}
