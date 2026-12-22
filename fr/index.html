@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/images/photo.jpg" as="image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&amp;family=Inter:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="/style.css?v=mono2">
+<link rel="stylesheet" href="/style.css?v=signature1">
 <meta property="og:url" content="https://nikita-budnetskiy.github.io/fr/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nikita Budnetskiy — Violoniste">
@@ -70,6 +70,42 @@
 <div class="languages"><a href="/" lang="en" hreflang="en" >EN</a><a href="/fr/" lang="fr" hreflang="fr" aria-current="page">FR</a><a href="/ru/" lang="ru" hreflang="ru" >RU</a></div>
 <button aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span></button>
 </header>
+<script>
+(() => {
+  const key = 'nb.intro.v1';
+  if (location.hash || scrollY || document.visibilityState === 'hidden' ||
+      !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, '1');
+  } catch { return; }
+  const mark = document.querySelector('.mark');
+  const box = mark.getBoundingClientRect();
+  const layer = document.createElement('div');
+  layer.className = 'entrance';
+  layer.setAttribute('aria-hidden', 'true');
+  layer.innerHTML = '<div>NB<span>.</span></div>';
+  mark.closest('.hero').append(layer);
+  const target = layer.firstChild;
+  const start = target.getBoundingClientRect();
+  layer.style.setProperty('--dx', (box.left + box.width/2 - start.left - start.width/2) + 'px');
+  layer.style.setProperty('--dy', (box.top + box.height/2 - start.top - start.height/2) + 'px');
+  layer.style.setProperty('--ratio', box.width / start.width);
+  const events = ['pointerdown','keydown','wheel','scroll','resize','pagehide'];
+  function dismiss() {
+    layer.remove();
+    mark.classList.remove('arriving');
+    events.forEach(type => window.removeEventListener(type, dismiss));
+    clearTimeout(timer);
+  }
+  const timer = setTimeout(dismiss, 1400);
+  events.forEach(type => window.addEventListener(type, dismiss, { passive:true }));
+  target.addEventListener('animationend', e => { if (e.target === target) dismiss(); });
+  mark.classList.add('arriving');
+  layer.classList.add('running');
+})();
+</script>
+
 <div class="copy">
 <div class="role">Violoniste · Soliste · Premier violon solo</div>
 <h1 lang="en">Nikita <span>Budnetskiy</span></h1>
