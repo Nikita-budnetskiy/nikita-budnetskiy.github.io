@@ -181,3 +181,23 @@ h1{font-size:24.6vw;margin-top:17px}
 .block h2:before{margin-bottom:10px}
 #about h2{margin-bottom:24px}
 }
+
+/* Monochrome photography */
+.portrait,main img{filter:grayscale(100%)}
+.section-title{align-self:start;position:sticky;top:2rem}
+.section-title img{display:block;width:100%;height:auto;margin-top:3vw}
+#events .section-title h2,#press .section-title h2{position:static}
+#about>div,.section-title{min-width:0}
+#about p{hyphens:auto}
+#about details p:last-child{margin-bottom:0}
+.role{letter-spacing:.105em;line-height:1.55;max-width:45vw}
+.role:before{flex:none}
+@media(min-width:761px){
+#events .section-title img{max-height:68vh;object-fit:cover;object-position:50% 34%}
+}
+@media(max-width:760px){
+.section-title{position:static}
+.section-title img{margin:0 0 32px}
+#events .section-title img{aspect-ratio:5/4;object-fit:cover;object-position:50% 37%}
+.role{max-width:100%;font-size:clamp(8px,2.4vw,11px);letter-spacing:.06em}
+}
