@@ -12,11 +12,11 @@ a:hover,summary:hover,.mark span{color:var(--accent)}
 .portrait,.hero:after{position:absolute;inset:0;z-index:-1}
 .portrait{left:15%;background:url(/images/photo.jpg) 50% 20%/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 50%);mask-image:linear-gradient(90deg,transparent,#000 50%)}
 .hero:after{content:'';background:linear-gradient(#080808bd,transparent 25%,transparent 49%,#080808 95%),linear-gradient(90deg,#0b0b0b 14%,transparent 68%)}
-header,nav,.languages,.play,.role,footer div{display:flex;align-items:center}
+header,nav,.languages,.role,footer div{display:flex;align-items:center}
 header{position:relative;z-index:3;justify-content:space-between;padding:clamp(22px,4svh,52px) 4% 0}
 .mark{font:900 32px Arial,sans-serif;letter-spacing:-3px}
 nav{gap:3vw;font-size:15px}
-.languages,.play,.role,h3{font-size:12px;letter-spacing:1.55px;text-transform:uppercase}
+.languages,.role,h3{font-size:12px;letter-spacing:1.55px;text-transform:uppercase}
 .languages{gap:6px}
 .languages a,nav a{padding:12px 5px}
 .languages a:not([aria-current]){opacity:.8}
@@ -27,9 +27,6 @@ button{display:none}
 .role:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--accent)}
 h1{font:400 16.84vw/.79 Encore,Impact,sans-serif;letter-spacing:-.025em;white-space:nowrap;position:absolute;bottom:0;color:var(--accent);text-transform:uppercase}
 .copy p{font:italic 500 clamp(24px,2.18vw,48px)/1.07 'Cormorant Garamond',Georgia,serif;margin:15px 0 32px}
-.play{gap:16px;width:fit-content}
-i{border:1px solid var(--accent);width:50px;height:50px;display:grid;place-items:center;border-radius:50%;color:var(--accent)}
-.play:hover i{background:var(--accent);color:var(--ink)}
 .block,footer{padding:7vw 4%}
 .block{display:grid;grid-template-columns:30% 1fr;gap:4%;border-top:1px solid #444}
 h2{font-size:clamp(30px,4.1vw,110px);letter-spacing:-.055em;font-weight:600;line-height:1.1}
@@ -62,7 +59,7 @@ footer div{border-top:1px solid;padding-top:24px;justify-content:space-between;f
 header{padding:18px 5% 0}
 .mark{font-size:28px}
 .languages{margin-left:auto;gap:3px}
-.languages,.play,.role{font-size:10px}
+.languages,.role{font-size:10px}
 button{display:grid;place-items:center;background:none;border:0;color:inherit;width:42px;height:44px;padding:0 0 0 12px}
 button span{width:24px;height:10px;border-block:1.5px solid}
 .open button span{height:2px;border-bottom:0}
@@ -76,7 +73,6 @@ nav{display:none}
 .copy{inset:auto 5% 7%}
 h1{position:static;font-size:25.6vw;white-space:normal;margin:18px 0 12px}
 .copy p{font-size:21px;margin:12px 0 21px}
-i{width:40px;height:40px}
 .block,footer{display:block;padding:54px 5%}
 .block h2{margin-bottom:26px}
 li{display:flex;flex-direction:column;align-items:start;gap:6px;padding:18px 0}
@@ -124,9 +120,7 @@ header{margin:0 5%;padding:20px 0;border-bottom:1px solid #ffffff40}
 .role{font-weight:600;letter-spacing:.15em}
 h1{position:static;font-size:min(12.1vw,18svh);line-height:.83;color:var(--paper);margin:min(3.4vh,3vw) 0 0}
 h1 span{display:block;color:var(--accent)}
-.copy p{margin:min(2.5vh,2vw) 0 min(3vh,2.4vw)}
-.play i{background:var(--accent);color:var(--ink);width:46px;height:46px}
-.play:hover i{background:var(--paper);border-color:transparent}
+.copy p{margin:min(2.5vh,2vw) 0 0}
 .next:not([hidden]){display:flex;align-items:center;gap:4vw;padding:0 5%;min-height:88px;background:var(--accent);color:var(--ink)}
 .next>span{font:600 11px/1.3 Inter,Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
 .next a{display:flex;align-items:center;gap:3vw;flex:1;padding:20px 0;font-size:15px}
@@ -164,8 +158,7 @@ header.open{margin:0;padding-inline:5%}
 .copy{inset:auto 5% 5%}
 .role{letter-spacing:.11em}
 h1{font-size:24.6vw;margin-top:17px}
-.copy p{margin:14px 0 18px;font-size:21px}
-.play i{width:37px;height:37px}
+.copy p{margin:14px 0 0;font-size:21px}
 .next:not([hidden]){display:block;padding:16px 5%;min-height:96px}
 .next>span{font-size:10px}
 .next a{position:relative;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;padding:5px 32px 0 0;font-size:13px}
