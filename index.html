@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/images/photo.jpg" as="image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&amp;family=Inter:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="/style.css?v=season27">
+<link rel="stylesheet" href="/style.css?v=atelier1">
 <meta property="og:url" content="https://nikita-budnetskiy.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nikita Budnetskiy — Violinist">
@@ -72,14 +72,14 @@
 </header>
 <div class="copy">
 <div class="role">Violinist & Concertmaster</div>
-<h1 lang="en">Nikita Budnetskiy</h1>
+<h1 lang="en">Nikita <span>Budnetskiy</span></h1>
 <p lang="fr">Orchestre de l’Opéra Royal<br>de Versailles</p>
 <a class="play" href="https://www.youtube.com/@nikitabudnetskiy/videos"><i aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1L14 8 2 15Z"/></svg></i>Watch on YouTube</a>
 </div>
 </section>
+<aside class="next" hidden><span>Next concert</span><a href="#events"></a></aside>
 <section id="about" class="block">
-<h2>Biography</h2>
-<div><p class="lead">Nikita Budnetskiy is a Paris-based violinist and concertmaster of the Orchestre de l’Opéra Royal de Versailles.</p>
+<img loading="lazy" src="/images/DSCF1863.webp" alt="Nikita Budnetskiy playing the violin" width="1279" height="1536"><div><h2>Biography</h2><p class="lead">Nikita Budnetskiy is a Paris-based violinist and concertmaster of the Orchestre de l’Opéra Royal de Versailles.</p>
 <p>He works regularly with Les Musiciens du Prince – Monaco, Gabetta Consort under the direction of Andrés Gabetta, and Ensemble Matheus under the direction of Jean-Christophe Spinosi.</p>
 <details><summary>Full biography</summary>
 <p>Nikita has appeared at major international festivals, including the Lucerne Festival, where he collaborated with Gianluca Capuano and Cecilia Bartoli, and the Bayreuth Baroque Opera Festival, contributing to productions at the forefront of today’s baroque performance practice. His work spans baroque, classical, and romantic repertoire, with a particular focus on stylistic depth and expressive clarity.</p><p>His international touring activity includes performances throughout Europe, as well as solo appearances in Colombia, China, and South Korea. He has collaborated with some of the most distinguished musicians of our time, including Maxim Vengerov, Julian Rachlin, Gidon Kremer, Martha Argerich, and Mischa Maisky.</p><p>Born in Minsk, Nikita began studying the violin at the age of four. He graduated with highest honors from the Moscow State Tchaikovsky Conservatory, where he studied under Professor Irina Bochkova. At just nineteen, he was appointed soloist of the State Chamber Orchestra of Russia and became a soloist of the Moscow Philharmonic, marking the beginning of his international career.</p><p>In 2015, he was awarded First Prize at the Johannes Brahms International Competition in Austria.</p>
@@ -88,6 +88,7 @@
 <section id="events" class="block">
 <h2>Concerts</h2><div>
 <div id="future"><h3>Upcoming concerts</h3>
+<details class="solo" hidden><summary>Solo appearances</summary><ul></ul></details>
 <ul id="dates">
 <li><time datetime="2026-12-27">27 December 2026</time><strong><a href="https://www.operaroyal-versailles.fr/evenement/donizetti-la-fille-du-regiment-2026-2027/" target="_blank" rel="noopener noreferrer">Donizetti · La Fille du régiment <b aria-hidden="true">↗</b></a></strong><span>Versailles<em>Opéra Royal</em></span></li>
 <li><time datetime="2026-12-29">29 December 2026</time><strong><a href="https://www.operaroyal-versailles.fr/evenement/donizetti-la-fille-du-regiment-2026-2027/" target="_blank" rel="noopener noreferrer">Donizetti · La Fille du régiment <b aria-hidden="true">↗</b></a></strong><span>Versailles<em>Opéra Royal</em></span></li>
@@ -178,5 +179,5 @@ document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && header.classList.contains('open')){toggle(false);button.focus()}});
 header.addEventListener('focusout',e=>{if(e.relatedTarget && !header.contains(e.relatedTarget))toggle(false)});
 </script>
-<script src="/concerts.js?v=season27"></script>
+<script src="/concerts.js?v=atelier1"></script>
 </body></html>

@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/images/photo.jpg" as="image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&amp;family=Inter:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="/style.css?v=season27">
+<link rel="stylesheet" href="/style.css?v=atelier1">
 <meta property="og:url" content="https://nikita-budnetskiy.github.io/ru/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Никита Буднецкий — Скрипач">
@@ -72,14 +72,14 @@
 </header>
 <div class="copy">
 <div class="role">Скрипач и концертмейстер</div>
-<h1 lang="en">Nikita Budnetskiy</h1>
+<h1 lang="en">Nikita <span>Budnetskiy</span></h1>
 <p lang="fr">Orchestre de l’Opéra Royal<br>de Versailles</p>
 <a class="play" href="https://www.youtube.com/@nikitabudnetskiy/videos"><i aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1L14 8 2 15Z"/></svg></i>Смотреть на YouTube</a>
 </div>
 </section>
+<aside class="next" hidden><span>Ближайший концерт</span><a href="#events"></a></aside>
 <section id="about" class="block">
-<h2>Биография</h2>
-<div><p class="lead">Никита Буднецкий — скрипач, концертмейстер оркестра Королевской оперы Версаля. Живёт в Париже.</p>
+<img loading="lazy" src="/images/DSCF1863.webp" alt="Никита Буднецкий играет на скрипке" width="1279" height="1536"><div><h2>Биография</h2><p class="lead">Никита Буднецкий — скрипач, концертмейстер оркестра Королевской оперы Версаля. Живёт в Париже.</p>
 <p>Среди постоянных партнёров Никиты — Les Musiciens du Prince – Monaco, Gabetta Consort под управлением Андреса Габетты и Ensemble Matheus под управлением Жан-Кристофа Спинози.</p>
 <details><summary>Полная биография</summary>
 <p>Никита выступает как солист и ансамблевый музыкант на крупнейших европейских сценах, а также гастролирует в Колумбии, Китае и Южной Корее. Он принимал участие в Люцернском фестивале, где сотрудничал с Джанлукой Капуано и Чечилией Бартоли, а также выступал на Байройтском барочном фестивале.</p><p>Лауреат Первой премии Международного конкурса имени Иоганнеса Брамса в Австрии.</p><p>Никита Буднецкий сегодня ведёт активную международную карьеру, сочетая оркестровые, сольные и камерные проекты.</p>
@@ -88,6 +88,7 @@
 <section id="events" class="block">
 <h2>Концерты</h2><div>
 <div id="future"><h3>Ближайшие концерты</h3>
+<details class="solo" hidden><summary>Сольные выступления</summary><ul></ul></details>
 <ul id="dates">
 <li><time datetime="2026-12-27">27 декабря 2026</time><strong><a href="https://www.operaroyal-versailles.fr/evenement/donizetti-la-fille-du-regiment-2026-2027/" target="_blank" rel="noopener noreferrer">Доницетти · Дочь полка <b aria-hidden="true">↗</b></a></strong><span>Versailles<em>Opéra Royal</em></span></li>
 <li><time datetime="2026-12-29">29 декабря 2026</time><strong><a href="https://www.operaroyal-versailles.fr/evenement/donizetti-la-fille-du-regiment-2026-2027/" target="_blank" rel="noopener noreferrer">Доницетти · Дочь полка <b aria-hidden="true">↗</b></a></strong><span>Versailles<em>Opéra Royal</em></span></li>
@@ -178,5 +179,5 @@ document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && header.classList.contains('open')){toggle(false);button.focus()}});
 header.addEventListener('focusout',e=>{if(e.relatedTarget && !header.contains(e.relatedTarget))toggle(false)});
 </script>
-<script src="/concerts.js?v=season27"></script>
+<script src="/concerts.js?v=atelier1"></script>
 </body></html>

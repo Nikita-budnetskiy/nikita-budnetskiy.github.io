@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/images/photo.jpg" as="image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&amp;family=Inter:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="/style.css?v=season27">
+<link rel="stylesheet" href="/style.css?v=atelier1">
 <meta property="og:url" content="https://nikita-budnetskiy.github.io/fr/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nikita Budnetskiy — Violoniste">
@@ -72,14 +72,14 @@
 </header>
 <div class="copy">
 <div class="role">Violoniste et premier violon solo</div>
-<h1 lang="en">Nikita Budnetskiy</h1>
+<h1 lang="en">Nikita <span>Budnetskiy</span></h1>
 <p lang="fr">Orchestre de l’Opéra Royal<br>de Versailles</p>
 <a class="play" href="https://www.youtube.com/@nikitabudnetskiy/videos"><i aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1L14 8 2 15Z"/></svg></i>Voir sur YouTube</a>
 </div>
 </section>
+<aside class="next" hidden><span>Prochain concert</span><a href="#events"></a></aside>
 <section id="about" class="block">
-<h2>Biographie</h2>
-<div><p class="lead">Nikita Budnetskiy est violoniste à Paris et premier violon solo de l’Orchestre de l’Opéra Royal de Versailles.</p>
+<img loading="lazy" src="/images/DSCF1863.webp" alt="Nikita Budnetskiy au violon" width="1279" height="1536"><div><h2>Biographie</h2><p class="lead">Nikita Budnetskiy est violoniste à Paris et premier violon solo de l’Orchestre de l’Opéra Royal de Versailles.</p>
 <p>Il collabore régulièrement avec Les Musiciens du Prince – Monaco, le Gabetta Consort dirigé par Andrés Gabetta et l’Ensemble Matheus dirigé par Jean-Christophe Spinosi.</p>
 <details><summary>Biographie complète</summary>
 <p>Nikita s’est produit en soliste et en musique de chambre sur les principales scènes européennes, ainsi qu’en Colombie, en Chine et en Corée du Sud. Il a participé au Festival de Lucerne, où il a collaboré avec Gianluca Capuano et Cecilia Bartoli, et s’est également produit au Festival baroque de Bayreuth.</p><p>Lauréat du Premier Prix du Concours international Johannes Brahms en Autriche, Nikita Budnetskiy développe aujourd’hui une carrière internationale active, mêlant projets orchestraux, solistes et de musique de chambre.</p>
@@ -88,6 +88,7 @@
 <section id="events" class="block">
 <h2>Concerts</h2><div>
 <div id="future"><h3>Concerts à venir</h3>
+<details class="solo" hidden><summary>En soliste</summary><ul></ul></details>
 <ul id="dates">
 <li><time datetime="2026-12-27">27 décembre 2026</time><strong><a href="https://www.operaroyal-versailles.fr/evenement/donizetti-la-fille-du-regiment-2026-2027/" target="_blank" rel="noopener noreferrer">Donizetti · La Fille du régiment <b aria-hidden="true">↗</b></a></strong><span>Versailles<em>Opéra Royal</em></span></li>
 <li><time datetime="2026-12-29">29 décembre 2026</time><strong><a href="https://www.operaroyal-versailles.fr/evenement/donizetti-la-fille-du-regiment-2026-2027/" target="_blank" rel="noopener noreferrer">Donizetti · La Fille du régiment <b aria-hidden="true">↗</b></a></strong><span>Versailles<em>Opéra Royal</em></span></li>
@@ -178,5 +179,5 @@ document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && header.classList.contains('open')){toggle(false);button.focus()}});
 header.addEventListener('focusout',e=>{if(e.relatedTarget && !header.contains(e.relatedTarget))toggle(false)});
 </script>
-<script src="/concerts.js?v=season27"></script>
+<script src="/concerts.js?v=atelier1"></script>
 </body></html>
